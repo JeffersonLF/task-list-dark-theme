@@ -1,0 +1,42 @@
+/* Variáveis globais */
+:root {
+    --bg: #00FF00;        /* fundo claro */
+    --fontColor: #000000; /* texto claro */
+}
+
+/* Estilo geral */
+body {
+    font-family: monospace;
+    background: var(--bg);
+    color: var(--fontColor);
+}
+
+/* Tema claro */
+.light-theme {
+    --bg: #00FF00;        /* verde */
+    --fontColor: #000000; /* preto */
+}
+
+/* Tema escuro */
+.dark-theme {
+    --bg: #000000;        /* preto */
+    --fontColor: #FFFFFF; /* branco */
+}
+
+/* Lista */
+ul {
+    font-family: helvetica;
+}
+
+li {
+    list-style: circle;
+}
+
+.list {
+    list-style: square;
+}
+
+/* ID */
+#msg {
+    font-family: monospace;
+}
